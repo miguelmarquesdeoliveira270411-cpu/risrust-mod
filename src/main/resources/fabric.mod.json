@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "prisrust",
+  "version": "${version}",
+  "name": "prisRust",
+  "description": "HUD, zoom, menu e auto farm (só mobs) do prisRust.",
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.prisrust.mod.PrisMod"] },
+  "mixins": ["prisrust.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
